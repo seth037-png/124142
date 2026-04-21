@@ -1,0 +1,79 @@
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-black text-white">
+
+      {/* NAV */}
+      <nav className="fixed top-0 w-full bg-black/60 backdrop-blur-md border-b border-white/10 px-6 py-4 flex justify-between items-center">
+        <h1 className="font-bold text-xl">DevPortfolio</h1>
+        <div className="space-x-6 text-sm text-zinc-300">
+          <a href="#about" className="hover:text-white">Обо мне</a>
+          <a href="#projects" className="hover:text-white">Проекты</a>
+          <a href="#contact" className="hover:text-white">Контакты</a>
+        </div>
+      </nav>
+
+      {/* HERO */}
+      <header className="pt-40 pb-32 text-center bg-gradient-to-b from-zinc-900 to-black">
+        <h1 className="text-6xl font-extrabold mb-4">Frontend Developer</h1>
+        <p className="text-zinc-400 text-lg mb-6">Создаю премиум сайты для бизнеса и фриланса</p>
+        <a
+          href="https://t.me/yourname"
+          className="px-6 py-3 bg-cyan-400 text-black rounded-xl font-semibold hover:scale-105 transition"
+        >
+          Написать мне
+        </a>
+      </header>
+
+      {/* ABOUT */}
+      <section id="about" className="max-w-4xl mx-auto py-20 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-4">Обо мне</h2>
+        <p className="text-zinc-400">
+          Я создаю современные, быстрые и продающие сайты. Специализируюсь на лендингах,
+          портфолио и бизнес-страницах с премиум дизайном.
+        </p>
+      </section>
+
+      {/* PROJECTS */}
+      <section id="projects" className="py-20 px-6">
+        <h2 className="text-3xl font-bold text-center mb-10">Проекты</h2>
+
+        <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+          <div className="bg-zinc-900 p-6 rounded-2xl border border-white/10 hover:scale-105 transition">
+            <h3 className="text-xl font-semibold mb-2">Business Landing</h3>
+            <p className="text-zinc-400">Сайт для малого бизнеса с конверсией</p>
+          </div>
+
+          <div className="bg-zinc-900 p-6 rounded-2xl border border-white/10 hover:scale-105 transition">
+            <h3 className="text-xl font-semibold mb-2">Portfolio Site</h3>
+            <p className="text-zinc-400">Премиум портфолио разработчика</p>
+          </div>
+
+          <div className="bg-zinc-900 p-6 rounded-2xl border border-white/10 hover:scale-105 transition">
+            <h3 className="text-xl font-semibold mb-2">Landing Page</h3>
+            <p className="text-zinc-400">Продающий лендинг под продукт</p>
+          </div>
+
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section id="contact" className="py-20 text-center bg-zinc-950">
+        <h2 className="text-3xl font-bold mb-3">Готов к работе</h2>
+        <p className="text-zinc-400 mb-6">Открыт к заказам каждый день</p>
+        <a
+          href="https://t.me/yourname"
+          className="px-6 py-3 bg-cyan-400 text-black rounded-xl font-semibold hover:scale-105 transition"
+        >
+          Связаться со мной
+        </a>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="text-center py-6 text-zinc-500 text-sm">
+        © 2026 DevPortfolio. All rights reserved.
+      </footer>
+
+    </div>
+  );
+}
